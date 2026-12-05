@@ -3,7 +3,6 @@ const titleInput = document.getElementById('task-title');
 const priorityInput = document.getElementById('task-priority');
 const taskList = document.getElementById('task-list');
 
-// Load saved tasks (or start with an empty list)
 let tasks = JSON.parse(localStorage.getItem('tasks')) || [];
 
 function saveTasks() {
